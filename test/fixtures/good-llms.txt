@@ -1,0 +1,11 @@
+# Acme Analytics
+
+> Acme Analytics builds revenue forecasting software for B2B finance teams that run on Salesforce.
+
+## Pages
+
+- [Product](https://acme.com/product): How the forecasting model works and what it connects to.
+- [Pricing](https://acme.com/pricing): Plans by number of seats, billed monthly or yearly.
+- [Docs](https://docs.acme.com/): Setup, the Salesforce connector and the API reference.
+- [About](https://acme.com/about): Who we are and who we build for.
+- [Contact](https://acme.com/contact): Sales and support addresses.

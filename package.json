@@ -1,0 +1,17 @@
+{
+  "name": "zrev-aeo",
+  "version": "1.0.0",
+  "description": "How readable is your website to AI assistants? Scores llms.txt, structured data and AI-crawler access from the command line. No account, no API key, nothing sent anywhere but the site you check.",
+  "type": "module",
+  "bin": { "zrev-aeo": "bin/zrev-aeo.js" },
+  "exports": { ".": "./src/read.js", "./checks": "./src/checks.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["aeo", "answer engine optimization", "llms.txt", "geo", "ai search", "seo", "structured data", "json-ld", "robots.txt", "gptbot", "claudebot", "cli"],
+  "homepage": "https://github.com/shivilsahni/zrev-aeo#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/shivilsahni/zrev-aeo.git" },
+  "bugs": { "url": "https://github.com/shivilsahni/zrev-aeo/issues" },
+  "author": "zRev AI (https://www.zrev.ai)",
+  "license": "MIT"
+}
