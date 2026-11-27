@@ -11,7 +11,7 @@ No install, no account, no API key. It runs on your machine and talks only to th
 
 ```
 vercel.com  Agentic Infrastructure - Vercel
-  AEO score  100 / 100   Level with the 76 of 251 B2B software companies (30%) that scored 100 in the 2026 study.
+  AEO score  100 / 100   Level with the 273 of 828 B2B software companies (33%) that scored 100 in the 2026 study.
 
   llms.txt  100 / 100  7 of 7 checks · https://vercel.com/llms.txt
     ✓ Has a top-level # title
@@ -47,7 +47,7 @@ own domain, `##` sections, more than 300 characters, under 30KB.
 
 It is the same formula as the [zRev AEO Lens](https://chromewebstore.google.com/detail/zrev-aeo-lens/pabglhmkdkmbeggeegibghgnahholcgg)
 and as [The State of AEO in B2B SaaS, 2026](https://www.zrev.ai/insights/state-of-aeo-b2b-saas-2026?utm_source=github&utm_medium=readme&utm_campaign=zrev-aeo),
-a study of 251 B2B software homepages (dataset: [doi.org/10.5281/zenodo.23054243](https://doi.org/10.5281/zenodo.23054243)).
+a study of B2B software homepages (828 read in November 2026; dataset of the September edition: [doi.org/10.5281/zenodo.23054243](https://doi.org/10.5281/zenodo.23054243)).
 So a score here can be read against that sample: the median was 75 and 30% scored 100.
 
 The structured-data checks under the score (logo, sameAs, description, an offering, blocks that parse) are advice

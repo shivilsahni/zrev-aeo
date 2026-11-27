@@ -68,10 +68,10 @@ test("the AEO score is llms/2 + 25 for JSON-LD + 25 for open crawlers", () => {
 });
 
 test("peer band places a score against the 2026 study", () => {
-  assert.equal(peerBand(100).ahead, 70);
-  assert.equal(peerBand(49).ahead, 15);
+  assert.equal(peerBand(100).ahead, 67);
+  assert.equal(peerBand(49).ahead, 10);
   assert.ok(peerBand(75).ahead > peerBand(74).ahead);
-  assert.match(peerBand(10).line, /251/);
+  assert.match(peerBand(10).line, /828/);
 });
 
 test("the CLI prints help and rejects a bad domain without touching the network", () => {

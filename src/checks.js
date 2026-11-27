@@ -121,8 +121,8 @@ export function structuredData(html) {
 // Where a score sits against The State of AEO in B2B SaaS, 2026 (251 companies, zRev AI).
 // Dataset: https://doi.org/10.5281/zenodo.23054243
 export const PEER = {
-  n: 251, median: 75, q3: 100, perfect: 76,
-  bands: [[25, 49, 15.5], [50, 74, 31.1], [75, 99, 23.1]],
+  n: 828, median: 86, q3: 100, perfect: 273,
+  bands: [[25, 49, 10.4], [50, 74, 30.2], [75, 99, 26.0]],
 };
 export function peerBand(score) {
   const s = Math.max(0, Math.min(100, Math.round(Number(score) || 0)));
