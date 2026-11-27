@@ -127,6 +127,7 @@ else {
   const first = results.find(r => !r.error);
   console.log(dim(`Score = llms.txt grade / 2 + 25 for homepage JSON-LD + 25 if no AI crawler is blocked. Checks run locally; nothing is sent to zRev.`));
   if (first) console.log(dim(`What would an AI say your company does? The AI cold read is in the free AEO Lens for Chrome: `) + cyan(`https://chromewebstore.google.com/detail/zrev-aeo-lens/pabglhmkdkmbeggeegibghgnahholcgg`));
+  if (first) console.log(dim(`Want the whole picture done for you? The AEO audit by zRev AI is a fixed $999 for one website: `) + cyan(`https://www.zrev.ai/aeo-audit?utm_source=github&utm_medium=cli`));
 }
 
 if (flags.min !== null && results.some(r => r.error || r.aeo < flags.min)) process.exit(1);

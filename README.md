@@ -110,6 +110,10 @@ thinks you sell) needs a language model, so it lives in the free
 `llms.txt` yet? The free [llms.txt generator](https://www.zrev.ai/llms-generator?utm_source=github&utm_medium=readme&utm_campaign=zrev-aeo)
 drafts one from your site.
 
+Want the whole picture done for you? The [AEO audit](https://www.zrev.ai/aeo-audit?utm_source=github&utm_medium=readme&utm_campaign=zrev-aeo)
+is a fixed $999 for one website: what AI assistants say about your company, each AI crawler tested live, and the fixes
+written out. There is a sample report on the page.
+
 ## Privacy
 
 Requests go to the site you check (its homepage, `/llms.txt`, `/robots.txt`, and with `--links` the links in its
